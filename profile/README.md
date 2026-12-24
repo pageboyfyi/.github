@@ -23,3 +23,5 @@ Run the [shell or Python examples](https://github.com/pageboyfyi/examples) in dr
 [Cookbook](https://pageboy.fyi/cookbook) · [Agent instructions](https://pageboy.fyi/skill.md) · [OpenAPI](https://pageboy.fyi/openapi.json)
 
 Keep source keys and private addresses out of issues and screenshots. Use short messages you’re comfortable seeing on a lock screen.
+
+Pageboy is made by [Four Boston](https://fourboston.com).
